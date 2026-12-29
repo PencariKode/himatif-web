@@ -2,6 +2,7 @@
 const nextConfig = {
   reactCompiler: true,
   experimental: {
+    agentUpgrade: "security",
     proxyClientMaxBodySize: "300mb",
     serverActions: {
       bodySizeLimit: "300mb",
